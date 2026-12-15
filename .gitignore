@@ -1,0 +1,5 @@
+# Licensed market data and downloads: never commit anything in data/ (see README, "Data")
+data/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
